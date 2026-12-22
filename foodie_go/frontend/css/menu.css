@@ -1,0 +1,46 @@
+
+/* =================================
+   QUICKBITE - MENU PAGE
+================================= */
+
+.menu-tools {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.menu-tools input,
+.menu-tools select {
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+}
+
+.menu-tools input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.menu-tools input:focus,
+.menu-tools select:focus {
+    border-color: var(--primary);
+}
+
+.menu-category {
+    margin-bottom: 35px;
+}
+
+.menu-category h2 {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}

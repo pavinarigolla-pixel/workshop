@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite | Food Delivery</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Quick<span>Bite.</span></a>
+
+    <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="my-orders.html">My Orders</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="login.html" class="login-btn">Login</a>
+        <a href="cart.html" class="cart-btn">
+            🛒 Cart <span id="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">FAST DELIVERY • FRESH FOOD</span>
+
+            <h1>
+                Delicious Food,
+                <span>Delivered Fast.</span>
+            </h1>
+
+            <p>
+                Discover your favorite meals from the best restaurants
+                and get them delivered right to your doorstep.
+            </p>
+
+            <div class="hero-actions">
+                <a href="menu.html" class="primary-btn">Order Now →</a>
+                <a href="#restaurants" class="secondary-btn">Explore Restaurants</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                alt="Delicious pizza">
+        </div>
+    </section>
+
+    <section class="categories section-container">
+        <div class="section-heading">
+            <div>
+                <span class="small-heading">EXPLORE MENU</span>
+                <h2>What's on your mind?</h2>
+            </div>
+            <a href="menu.html" class="view-all">View All →</a>
+        </div>
+
+        <div class="category-list">
+            <a href="menu.html?category=Pizza" class="category-card">
+                <span>🍕</span>
+                <h3>Pizza</h3>
+            </a>
+
+            <a href="menu.html?category=Burger" class="category-card">
+                <span>🍔</span>
+                <h3>Burgers</h3>
+            </a>
+
+            <a href="menu.html?category=Biryani" class="category-card">
+                <span>🍛</span>
+                <h3>Biryani</h3>
+            </a>
+
+            <a href="menu.html?category=Chinese" class="category-card">
+                <span>🍜</span>
+                <h3>Chinese</h3>
+            </a>
+
+            <a href="menu.html?category=Dessert" class="category-card">
+                <span>🍰</span>
+                <h3>Desserts</h3>
+            </a>
+
+            <a href="menu.html?category=Drinks" class="category-card">
+                <span>🥤</span>
+                <h3>Drinks</h3>
+            </a>
+        </div>
+    </section>
+
+    <section class="popular section-container" id="restaurants">
+        <div class="section-heading">
+            <div>
+                <span class="small-heading">CUSTOMER FAVORITES</span>
+                <h2>Popular Food Items</h2>
+            </div>
+            <a href="menu.html" class="view-all">View Menu →</a>
+        </div>
+
+        <div class="food-grid" id="popular-foods">
+            <!-- Food cards are loaded through JavaScript -->
+        </div>
+    </section>
+
+    <section class="offer-banner section-container">
+        <div>
+            <span>LIMITED TIME OFFER</span>
+            <h2>Get 20% OFF on your first order!</h2>
+            <p>Fresh meals, great taste and exciting discounts.</p>
+            <a href="menu.html" class="primary-btn">Order Today</a>
+        </div>
+        <div class="offer-emoji">🍔</div>
+    </section>
+</main>
+
+<footer class="footer">
+    <h2>Quick<span>Bite.</span></h2>
+    <p>Good food. Great mood. Delivered to you.</p>
+    <p>© 2026 QuickBite. All rights reserved.</p>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+    displayPopularFoods();
+</script>
+
+</body>
+</html>

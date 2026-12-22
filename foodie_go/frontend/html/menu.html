@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Menu | QuickBite</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Quick<span>Bite.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="my-orders.html">My Orders</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="cart.html" class="cart-btn">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+
+        <div class="page-title">
+            <span class="small-heading">OUR MENU</span>
+            <h1>Explore Our Delicious Food</h1>
+            <p>Choose your favorite food and order today.</p>
+        </div>
+
+        <div class="menu-tools">
+            <input
+                type="search"
+                id="food-search"
+                placeholder="Search food items..."
+            >
+
+            <select id="category-filter">
+                <option value="All">All Categories</option>
+                <option value="Pizza">Pizza</option>
+                <option value="Burger">Burger</option>
+                <option value="Biryani">Biryani</option>
+                <option value="Chinese">Chinese</option>
+                <option value="Dessert">Dessert</option>
+                <option value="Drinks">Drinks</option>
+            </select>
+        </div>
+
+        <div class="food-grid" id="menu-foods">
+            <!-- Food items loaded by JavaScript -->
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <h2>Quick<span>Bite.</span></h2>
+        <p>Good food. Great mood. Delivered to you.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/menu.js"></script>
+
+</body>
+</html>

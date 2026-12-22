@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | QuickBite</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Quick<span>Bite.</span></a>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="my-orders.html" class="active">My Orders</a>
+    </nav>
+
+    <a href="cart.html" class="cart-btn">
+        🛒 Cart <span id="cart-count">0</span>
+    </a>
+</header>
+
+<main class="page-wrap">
+
+    <div class="page-title">
+        <span class="small-heading">ORDER HISTORY</span>
+        <h1>My Orders</h1>
+    </div>
+
+    <div id="orders-list">
+        <!-- Orders loaded using JavaScript -->
+    </div>
+
+</main>
+
+<script src="../js/main.js"></script>
+<script src="../js/order.js"></script>
+
+</body>
+</html>

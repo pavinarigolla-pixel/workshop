@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | QuickBite</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Quick<span>Bite.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="my-orders.html">My Orders</a>
+        </nav>
+
+        <a href="cart.html" class="cart-btn">
+            🛒 Cart <span id="cart-count">0</span>
+        </a>
+    </header>
+
+    <main class="page-wrap">
+
+        <div class="page-title">
+            <span class="small-heading">YOUR ORDER</span>
+            <h1>Shopping Cart</h1>
+            <p>Review your selected food items.</p>
+        </div>
+
+        <div id="cart-content">
+            <!-- Cart items loaded through JavaScript -->
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <h2>Quick<span>Bite.</span></h2>
+        <p>Good food. Great mood. Delivered to you.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/cart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+
+/* =================================
+   QUICKBITE - CART PAGE
+================================= */
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.cart-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.cart-row img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h3 {
+    font-size: 17px;
+}
+
+.cart-item-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+.qty-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.qty-btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: var(--secondary);
+    color: var(--primary);
+    border-radius: 6px;
+    font-weight: 800;
+}
+
+.remove-btn {
+    border: none;
+    background: transparent;
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.cart-summary {
+    position: sticky;
+    top: 100px;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    color: #666;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    margin-top: 18px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.cart-summary .primary-btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}

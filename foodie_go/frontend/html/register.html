@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | QuickBite</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Quick<span>Bite.</span></a>
+    <a href="menu.html" class="cart-btn">Browse Menu</a>
+</header>
+
+<main class="page-wrap narrow">
+
+    <div class="page-title">
+        <span class="small-heading">JOIN QUICKBITE</span>
+        <h1>Create Your Account</h1>
+    </div>
+
+    <form id="register-form" class="panel simple-form">
+
+        <label>
+            Full Name
+            <input type="text" required placeholder="Enter your name">
+        </label>
+
+        <label>
+            Email Address
+            <input type="email" required placeholder="Enter your email">
+        </label>
+
+        <label>
+            Password
+            <input type="password" required minlength="6"
+                   placeholder="Create a password">
+        </label>
+
+        <button type="submit" class="primary-btn">
+            Create Account
+        </button>
+
+        <p>Already have an account?
+            <a href="login.html" class="view-all">Login</a>
+        </p>
+
+    </form>
+
+</main>
+
+<script src="../js/main.js"></script>
+<script src="../js/auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+
+/* =================================
+   QUICKBITE - RESPONSIVE STYLES
+================================= */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+    .food-grid,
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-image {
+        max-width: 550px;
+        width: 100%;
+    }
+
+    .cart-layout,
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary,
+    .checkout-summary {
+        position: static;
+    }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        height: 240px;
+    }
+
+    .section-container {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .section-heading,
+    .page-title {
+        font-size: 25px;
+    }
+
+    .category-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .food-grid,
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card > img {
+        height: 220px;
+    }
+
+    .offer-banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-row {
+        flex-wrap: wrap;
+    }
+
+    .cart-row img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .menu-tools {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu-tools input,
+    .menu-tools select {
+        width: 100%;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .footer {
+        padding: 35px 20px;
+    }
+}

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | QuickBite</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Quick<span>Bite.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap">
+
+        <div class="page-title">
+            <span class="small-heading">ALMOST THERE</span>
+            <h1>Checkout</h1>
+            <p>Enter your delivery information.</p>
+        </div>
+
+        <div class="checkout-layout">
+
+            <form id="checkout-form" class="panel">
+
+                <h2>Delivery Details</h2>
+
+                <label>
+                    Full Name
+                    <input type="text" name="name" required>
+                </label>
+
+                <label>
+                    Phone Number
+                    <input
+                        type="tel"
+                        name="phone"
+                        pattern="[0-9]{10}"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Delivery Address
+                    <textarea
+                        name="address"
+                        rows="4"
+                        required
+                    ></textarea>
+                </label>
+
+                <label>
+                    Payment Method
+                    <select name="payment">
+                        <option value="Cash on Delivery">
+                            Cash on Delivery
+                        </option>
+                        <option value="UPI">
+                            UPI (Demo)
+                        </option>
+                    </select>
+                </label>
+
+                <button type="submit" class="primary-btn">
+                    Place Order
+                </button>
+
+            </form>
+
+            <aside class="panel" id="checkout-summary">
+                <!-- Order summary -->
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/cheskout.js"></script>
+
+</body>
+</html>
